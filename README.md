@@ -13,6 +13,8 @@
 
 I build practical software across web, backend, desktop, and beginner game development. My current focus is on full-stack applications with clean UI, backend APIs, authentication, database integration, and product-style features that feel complete rather than just academic demos.
 
+I am currently studying Information Technology at A. P. Shah Institute of Technology, Thane, and working toward becoming a strong, well-rounded developer.
+
 Right now I am interested in:
 
 - full-stack product development
@@ -95,6 +97,19 @@ ML / Generative Bots  [###------]
 - Comfortable moving across frontend, backend, and application-level implementation
 - Interested in building projects that combine software engineering with AI-assisted experiences
 
+## Achievements
+
+- `Rank 1` in the college hackathon `HackStreak 1.0`
+- Participated in `UIDAI 2025 Data Hackathon`
+- Participated in `GDG APSIT HackWINS`
+- Currently participating in `HackStreak 2.0`
+
+## Certifications
+
+- Certificate 01: `add-later`
+- Certificate 02: `add-later`
+- Certificate 03: `add-later`
+
 ## GitHub Overview
 
 <p>
@@ -105,6 +120,6 @@ ML / Generative Bots  [###------]
 ## Connect
 
 - GitHub: [@SohamTawde](https://github.com/SohamTawde)
-- LinkedIn: `add-your-link-here`
-- Portfolio: `add-your-link-here`
-- Twitter: `add-your-link-here`
+- LinkedIn: [soham-tawde](https://www.linkedin.com/in/soham-tawde-432705375?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
+- Portfolio: `coming soon`
+- Twitter: `coming soon`

@@ -8,7 +8,7 @@
   <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+author%3ASohamTawde+is%3Apublic"><b>Pull requests</b></a>
 </p>
 
-I’m **Soham**, an IT student at A. P. Shah Institute of Technology in Thane. I build web, desktop and Android apps. Lately I’ve been exploring how much a phone or laptop can do offline, from extracting text from photos to finding the exact moment in a recording that answers a question.
+I’m **Soham**, an IT student at A. P. Shah Institute of Technology in Thane. I build web, desktop and Android apps. Lately I’ve been exploring how much a phone or laptop can do offline, from extracting text from photos to sharing files directly between devices.
 
 ## Selected projects
 
@@ -20,9 +20,9 @@ I’m **Soham**, an IT student at A. P. Shah Institute of Technology in Thane. I
       Connect steps to sort files, preview every move and undo a run if the result looks wrong.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/SohamTawde/hackstreak"><img width="100%" src="https://raw.githubusercontent.com/SohamTawde/SohamTawde/main/assets/evidence.svg" alt="Evidence AI"></a>
-      <p><a href="https://github.com/SohamTawde/hackstreak"><b>Evidence AI</b></a> · Local AI</p>
-      Search documents, images and audio offline. Each answer points to the page, image or timestamp behind it.
+      <a href="https://github.com/SohamTawde/LANBridge"><img width="100%" src="https://raw.githubusercontent.com/SohamTawde/SohamTawde/main/assets/lanbridge.svg" alt="LANBridge"></a>
+      <p><a href="https://github.com/SohamTawde/LANBridge"><b>LANBridge</b></a> · Windows and Android</p>
+      Move files and clipboard text between your phone and PC over local Wi-Fi. Send files to Android over Bluetooth, too.
     </td>
   </tr>
   <tr>
@@ -43,7 +43,7 @@ I’m **Soham**, an IT student at A. P. Shah Institute of Technology in Thane. I
 
 I worked on an [e-commerce scanner](https://github.com/Purjeet979/SIH/pull/1) and [admin dashboard](https://github.com/Purjeet979/SIH/pull/2) for SIH, and contributed [risk analysis and multi-asset support](https://github.com/Aditya-singh9082/Portfolio_mangement-/pull/1) to a portfolio management project.
 
-More of my work includes [Nirbhaya](https://github.com/SohamTawde/Nirbhaya) for anonymous safety reporting and [LANBridge](https://github.com/SohamTawde/LANBridge) for sharing files and clipboard text between Windows and Android.
+I also worked on [Nirbhaya](https://github.com/SohamTawde/Nirbhaya), a platform for reporting safety concerns anonymously.
 
 ## Tools I use
 

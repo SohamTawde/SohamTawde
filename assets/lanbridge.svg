@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="144" viewBox="0 0 600 144" role="img" aria-label="LANBridge">
+  <style>
+    @keyframes transfer {
+      0%, 12% { transform:translate(-36px,1px) }
+      48%, 62% { transform:translate(39px,9px) }
+      100% { transform:translate(-36px,1px) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .file { animation:transfer 4s ease-in-out infinite }
+    }
+  </style>
+  <rect width="600" height="144" rx="18" fill="#2b204e"/>
+  <path d="M63 89h16v18h-16zM48 105h46v6H48z" fill="#aa8ae9"/>
+  <rect x="19" y="32" width="105" height="65" rx="9" fill="#c5a1ff"/>
+  <rect x="25" y="38" width="93" height="51" rx="5" fill="#584392"/>
+  <rect x="130" y="37" width="47" height="82" rx="10" fill="#8be4cf"/>
+  <rect x="135" y="43" width="37" height="66" rx="6" fill="#19525b"/>
+  <path d="M149 114h9" stroke="#19525b" stroke-width="3" stroke-linecap="round"/>
+  <path d="M69 64q42-46 84 11" stroke="#efe5ff" stroke-width="3" fill="none" stroke-dasharray="4 6"/>
+  <g class="file">
+    <path d="M94 44h16l9 9v23H94z" fill="#fff3d4" stroke="#2b204e" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M110 44v10h9" fill="#f9b96f"/>
+    <path d="M100 60h13m-13 6h9" stroke="#966c43" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <text x="201" y="87" font-family="Segoe UI,Arial,sans-serif" fill="#c5a1ff" font-size="48" letter-spacing="-1.5" font-weight="bold">LANBridge</text>
+</svg>

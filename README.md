@@ -1,6 +1,8 @@
-<img width="100%" src="https://raw.githubusercontent.com/SohamTawde/SohamTawde/main/assets/dusk.svg" alt="Soham Tawde, full-stack developer. A train crosses the water at dusk.">
+<img width="100%" src="https://raw.githubusercontent.com/SohamTawde/SohamTawde/main/assets/dusk.svg" alt="Soham Tawde, cross-platform software developer. A train crosses the water at dusk.">
 
 <p align="center">
+  <a href="https://skill-deploy-sg8vlsq040-sohamtawdes-projects.vercel.app/"><b>Portfolio</b></a>
+  &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/soham-tawde-432705375/"><b>LinkedIn</b></a>
   &nbsp; · &nbsp;
   <a href="https://github.com/SohamTawde?tab=repositories"><b>Repositories</b></a>
@@ -8,7 +10,7 @@
   <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+author%3ASohamTawde+is%3Apublic"><b>Pull requests</b></a>
 </p>
 
-I’m **Soham**, an IT student at A. P. Shah Institute of Technology in Thane. I build web, desktop and Android apps. Lately I’ve been exploring how much a phone or laptop can do offline, from extracting text from photos to sharing files directly between devices.
+I’m **Soham**, a cross-platform software developer studying Information Technology at A. P. Shah Institute of Technology in Thane. I build apps for Windows, Android and the web, with a focus on tools that work offline.
 
 ## Selected projects
 
@@ -28,8 +30,8 @@ I’m **Soham**, an IT student at A. P. Shah Institute of Technology in Thane. I
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/SohamTawde/Scribbly--A-Notes-app"><img width="100%" src="https://raw.githubusercontent.com/SohamTawde/SohamTawde/main/assets/notes.svg" alt="Scribbly"></a>
-      <p><a href="https://github.com/SohamTawde/Scribbly--A-Notes-app"><b>Scribbly</b></a> · Android</p>
-      Capture a sketch, transcribe a voice note or turn a photo into editable text. Pin the important bits to a sticky-note board.
+      <p><a href="https://github.com/SohamTawde/Scribbly--A-Notes-app"><b>Scribbly</b></a> · Android, Windows and web</p>
+      Pin text, sketches, checklists and voice notes to one board. On Android, turn a photo into editable text.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/SohamTawde/URBAN_EATS"><img width="100%" src="https://raw.githubusercontent.com/SohamTawde/SohamTawde/main/assets/urban.svg" alt="Urban Eats"></a>

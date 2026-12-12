@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 144" width="600" height="144" role="img" aria-label="Urban Eats">
+<style>
+@keyframes flow{to{stroke-dashoffset:-24}}
+@keyframes pulse{to{transform:scaleY(.4)}}
+@keyframes float{to{transform:translateY(-6px)}}
+@media(prefers-reduced-motion:no-preference){
+.flow{animation:flow 2s linear infinite}
+.pulse{transform-origin:0 80px;animation:pulse 1s ease-in-out infinite alternate}
+.float{animation:float 2.4s ease-in-out infinite alternate}
+}
+</style>
+<rect width="600" height="144" rx="18" fill="#38263e"/>
+<g stroke="#ffe4b3" fill="none" stroke-width="4" stroke-linecap="round" class="float"><path d="M77 44q-10-9 0-20m23 18q-10-9 0-24m23 26q-10-9 0-20"/></g><path fill="#fc9d69" d="M39 100a61 49 0 0 1 122 0Z"/><circle cx="100" cy="55" r="7" fill="#fc9d69"/><path d="M28 105h144l-15 12H43z" fill="#ffe1b3"/><path d="M60 87q6-14 20-18" stroke="#ffd7ac" stroke-width="6" fill="none" stroke-linecap="round"/>
+<text x="201" y="87" font-family="Segoe UI,Arial,sans-serif" fill="#ffae7e" font-size="48" letter-spacing="-1.5" font-weight="bold">Urban Eats</text>
+</svg>

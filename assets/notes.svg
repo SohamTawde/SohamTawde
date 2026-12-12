@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 144" width="600" height="144" role="img" aria-label="Scribbly">
+<style>
+@keyframes flow{to{stroke-dashoffset:-24}}
+@keyframes pulse{to{transform:scaleY(.4)}}
+@keyframes float{to{transform:translateY(-6px)}}
+@media(prefers-reduced-motion:no-preference){
+.flow{animation:flow 2s linear infinite}
+.pulse{transform-origin:0 80px;animation:pulse 1s ease-in-out infinite alternate}
+.float{animation:float 2.4s ease-in-out infinite alternate}
+}
+</style>
+<rect width="600" height="144" rx="18" fill="#492035"/>
+<g class="float"><rect x="54" y="24" width="90" height="94" rx="5" transform="rotate(12 99 71)" fill="#fc789b"/>
+<g transform="rotate(-9 95 78)"><path d="M45 22h93v68l-23 23H45Z" fill="#ffe598"/><path d="M115 113V90h23" fill="#ffb268"/>
+<path d="M61 54h52M61 66h42m-42 14q13-12 15 0t17-2" stroke="#a85a50" stroke-width="4" stroke-linecap="round" fill="none"/><circle cx="90" cy="29" r="9" fill="#ee5472"/></g></g>
+<text x="201" y="87" font-family="Segoe UI,Arial,sans-serif" fill="#ffa1bd" font-size="48" letter-spacing="-1.5" font-weight="bold">Scribbly</text>
+</svg>

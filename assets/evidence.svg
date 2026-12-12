@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 144" width="600" height="144" role="img" aria-label="Evidence AI">
+<style>
+@keyframes flow{to{stroke-dashoffset:-24}}
+@keyframes pulse{to{transform:scaleY(.4)}}
+@keyframes float{to{transform:translateY(-6px)}}
+@media(prefers-reduced-motion:no-preference){
+.flow{animation:flow 2s linear infinite}
+.pulse{transform-origin:0 80px;animation:pulse 1s ease-in-out infinite alternate}
+.float{animation:float 2.4s ease-in-out infinite alternate}
+}
+</style>
+<rect width="600" height="144" rx="18" fill="#2b204e"/>
+<g transform="rotate(-12 80 78)"><rect x="36" y="24" width="76" height="96" rx="9" fill="#9974ee"/><path stroke="#e9ddff" stroke-width="5" d="M50 44h47M50 57h39M50 70h43M50 83h25"/></g>
+<rect x="70" y="48" width="96" height="65" rx="14" fill="#f4eaff"/>
+<g stroke="#593ea0" stroke-width="5" stroke-linecap="round"><path class="pulse" style="animation-delay:-0s" d="M82 76.5v7"/><path class="pulse" style="animation-delay:-0.2s" d="M91 72v16"/><path class="pulse" style="animation-delay:-0.4s" d="M100 64v32"/><path class="pulse" style="animation-delay:-0.6000000000000001s" d="M109 70.5v19"/><path class="pulse" style="animation-delay:-0.8s" d="M118 58.5v43"/><path class="pulse" style="animation-delay:-1s" d="M127 66.5v27"/><path class="pulse" style="animation-delay:-1.2000000000000002s" d="M136 73v14"/><path class="pulse" style="animation-delay:-1.4000000000000001s" d="M145 69.5v21"/><path class="pulse" style="animation-delay:-1.6s" d="M154 76.5v7"/></g>
+<text x="201" y="87" font-family="Segoe UI,Arial,sans-serif" fill="#c5a1ff" font-size="48" letter-spacing="-1.5" font-weight="bold">Evidence AI</text>
+</svg>

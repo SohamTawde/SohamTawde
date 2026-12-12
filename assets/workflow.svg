@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 144" width="600" height="144" role="img" aria-label="Workflow Builder">
+<style>
+@keyframes flow{to{stroke-dashoffset:-24}}
+@keyframes pulse{to{transform:scaleY(.4)}}
+@keyframes float{to{transform:translateY(-6px)}}
+@media(prefers-reduced-motion:no-preference){
+.flow{animation:flow 2s linear infinite}
+.pulse{transform-origin:0 80px;animation:pulse 1s ease-in-out infinite alternate}
+.float{animation:float 2.4s ease-in-out infinite alternate}
+}
+</style>
+<rect width="600" height="144" rx="18" fill="#173449"/>
+<g fill="none" stroke="#7deed4" stroke-width="4"><path d="M74 72h20q9 0 9-9V43q0-9 9-9h30M103 62v36q0 9 9 9h30" stroke-dasharray="6 6" class="flow"/></g>
+<rect x="20" y="46" width="54" height="54" rx="14" fill="#c5f7e6"/><path fill="#136766" d="M34 63h10l5 5h11v17H34z"/>
+<rect x="142" y="14" width="40" height="40" rx="11" fill="#65e5c0"/><path d="m152 34 6 6 13-14" stroke="#17404a" stroke-width="4" fill="none"/>
+<rect x="142" y="87" width="40" height="40" rx="11" fill="#ffcb98"/><path d="M153 107h18" stroke="#694f55" stroke-width="4"/>
+<text x="201" y="87" font-family="Segoe UI,Arial,sans-serif" fill="#64e7c9" font-size="40" letter-spacing="-1.5" font-weight="bold">Workflow Builder</text>
+</svg>
